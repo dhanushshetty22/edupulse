@@ -1,0 +1,142 @@
+/* Uses the variables (--surface-2, --violet-300, etc.) defined in App.css */
+
+.student-profile {
+  padding: 0;
+}
+
+/* ---------- Banner ---------- */
+.profile-banner {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(480px 240px at 100% 0%, rgba(196, 181, 253, 0.28), transparent 65%),
+    linear-gradient(115deg, #2a0f52 0%, #4a1d8a 60%, #3a1675 100%);
+  border: 1px solid rgba(196, 181, 253, 0.22);
+  box-shadow:
+    0 24px 60px -24px rgba(124, 58, 237, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  padding: 34px;
+  border-radius: var(--r-lg);
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.profile-avatar {
+  width: 92px;
+  height: 92px;
+  background: linear-gradient(145deg, #2b1946, #1a0f2e);
+  color: var(--violet-300);
+  border: 1px solid rgba(196, 181, 253, 0.5);
+  box-shadow: 0 0 0 6px rgba(196, 181, 253, 0.1), 0 12px 30px rgba(0, 0, 0, 0.35);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.profile-banner h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.profile-banner p {
+  margin-bottom: 6px;
+  color: rgba(237, 228, 255, 0.88);
+}
+
+.profile-banner .id-chip {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #ede4ff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Sections ---------- */
+.section-title {
+  margin-top: 32px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.profile-details {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.section-title + .profile-details {
+  margin-top: 14px;
+}
+
+/* ---------- Detail cards ---------- */
+.profile-detail-card {
+  background: linear-gradient(180deg, var(--surface-3), var(--surface-2));
+  border: 1px solid var(--line);
+  padding: 22px;
+  border-radius: var(--r-md);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: border-color 0.3s var(--ease);
+}
+
+.profile-detail-card:hover {
+  border-color: rgba(167, 139, 250, 0.35);
+}
+
+.profile-detail-card svg {
+  color: var(--violet-300);
+  width: 44px;
+  height: 44px;
+  padding: 11px;
+  border-radius: 12px;
+  background: rgba(139, 92, 246, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(167, 139, 250, 0.2);
+  flex-shrink: 0;
+}
+
+.profile-detail-card > div {
+  min-width: 0;
+}
+
+.profile-detail-card small {
+  color: var(--text-faint);
+  font-size: 12px;
+}
+
+.profile-detail-card h3 {
+  color: var(--text);
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 700px) {
+  .profile-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 26px 22px;
+  }
+
+  .profile-details {
+    grid-template-columns: 1fr;
+  }
+}
